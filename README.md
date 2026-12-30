@@ -34,6 +34,7 @@ Third-year **B.Tech Information Technology** student at **CBIT, Hyderabad**. I w
 - **National Runner-Up, Smart India Hackathon 2025** (Grand Finale, Welingkar Institute, Mumbai)
 - **Three papers in one semester** across Computer Networks, Cloud Computing and Operating Systems
 - **Salesforce Certified Agentforce Specialist**
+- **Open Source Contributer** Currently Contributing to OpenWISP
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
